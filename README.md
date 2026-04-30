@@ -2,7 +2,7 @@
 
 ## How It Works
 
-Each vault is a git repository synced to a private GitHub repo. The **Obsidian Git** community plugin handles everything automatically — committing, pushing, and pulling every 10 minutes in the background. The `.obsidian/` config folder is tracked in git, so all settings and plugins sync across devices automatically.
+Each vault is a git repository synced to a private GitHub repo. The **Obsidian Git** community plugin handles everything automatically — committing, pushing, and pulling every 10 minutes in the background. The `.obsidian/` config folder is tracked in git, so all settings and plugins sync across devices automatically. 
 
 ---
 
@@ -35,7 +35,8 @@ git push -u origin main
 ### 3. Open in Obsidian
 
 - Obsidian → **Open folder as vault** → select the folder
-- Obsidian creates `.obsidian/` automatically
+- Obsidian creates `.obsidian/` automatically 
+- If you want to skip the manual setups for 4 and 5, we can just download this .obsidian/ folder. 
 
 ### 4. Install Obsidian Git plugin
 
